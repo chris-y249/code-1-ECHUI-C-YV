@@ -1,0 +1,24 @@
+h1{
+    color: red;
+}
+body{
+   background-color: lightskyblue;
+}
+body{
+
+text-align: center;
+}
+
+ul li{text-decoration:none;}
+button{
+    background-color: orange;
+    color: white;
+    font-size: 20px;
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover{background-color: darkorange;}
